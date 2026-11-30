@@ -145,3 +145,7 @@ sidebarSort: 1
 - [快速沃尔什变换精讲（FWT / FMT）：把「位运算卷积」从 O(n²) 压到 O(n log n)](fwt-bitwise-convolution.md)
 - [布谷哈希精讲（Cuckoo Hashing）：把「哈希冲突」从链表变成一场「挤地铁」](cuckoo-hashing.md)
 - [PageRank 精讲：从「先有鸡还是先有蛋」到幂迭代求解](pagerank.md)
+- [启发式合并精讲（Small-to-Large / DSU on Tree）：把「O(n²) 的合并」变成「O(n log n) 的搬运」](small-to-large-dsu-on-tree.md)
+- [Tarjan 求桥与割点精讲：从「删掉这条边会不会断」到双连通分量的一次性拆解](tarjan-bridge-cut-point.md)
+- [CDQ 分治与整体二分精讲：从「三维偏序」到「带修改的第 k 小」](cdq-divide-and-conquer.md)
+- [Link-Cut Tree 动态树精讲：从「树不会变」到「加边删边还能 O(log n) 查路径」](link-cut-tree.md)
