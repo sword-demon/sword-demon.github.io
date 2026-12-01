@@ -116,3 +116,4 @@ comment: false
 -   [Go 主机安全面试：Linux systemd generator 启动期持久化检测](go-hids-linux-systemd-generator-persistence-detection.md)
 -   [Go 主机安全面试：Linux FUSE 用户态文件系统挂载与目录遮蔽检测](go-hids-linux-fuse-mount-hiding-detection.md)
 -   [Go 主机安全面试：Linux IMA/EVM 完整性度量与策略降级检测](go-hids-linux-ima-evm-integrity-degradation-detection.md)
+-   [Go 主机安全面试：Windows 证书存储根证书注入与私钥关联检测](go-edr-windows-certificate-store-root-injection-detection.md)
