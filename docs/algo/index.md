@@ -149,3 +149,4 @@ sidebarSort: 1
 - [Tarjan 求桥与割点精讲：从「删掉这条边会不会断」到双连通分量的一次性拆解](tarjan-bridge-cut-point.md)
 - [CDQ 分治与整体二分精讲：从「三维偏序」到「带修改的第 k 小」](cdq-divide-and-conquer.md)
 - [Link-Cut Tree 动态树精讲：从「树不会变」到「加边删边还能 O(log n) 查路径」](link-cut-tree.md)
+- [Burrows-Wheeler 变换精讲（BWT / FM-index）：把「文本搜索」变成「只存最后一列就能反向查找」](burrows-wheeler-transform.md)
