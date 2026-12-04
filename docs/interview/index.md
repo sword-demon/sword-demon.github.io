@@ -118,3 +118,4 @@ comment: false
 -   [Go 主机安全面试：Linux IMA/EVM 完整性度量与策略降级检测](go-hids-linux-ima-evm-integrity-degradation-detection.md)
 -   [Go 主机安全面试：Windows 证书存储根证书注入与私钥关联检测](go-edr-windows-certificate-store-root-injection-detection.md)
 -   [Go 主机安全面试：Linux User Namespace UID 映射与权限提升检测](go-hids-linux-user-namespace-privesc-detection.md)
+-   [Go 主机安全面试：Linux 隐藏进程跨视图对账检测](go-hids-linux-hidden-process-cross-view-detection.md)
