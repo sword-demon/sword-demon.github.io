@@ -120,3 +120,4 @@ comment: false
 -   [Go 主机安全面试：Linux User Namespace UID 映射与权限提升检测](go-hids-linux-user-namespace-privesc-detection.md)
 -   [Go 主机安全面试：Linux 隐藏进程跨视图对账检测](go-hids-linux-hidden-process-cross-view-detection.md)
 -   [Go 主机安全面试：Windows Exploit Protection 漏洞缓解策略降级检测](go-edr-windows-exploit-protection-mitigation-degradation-detection.md)
+-   [Go 主机安全面试：Windows AppCompat Shim 应用兼容性垫片持久化检测](go-edr-windows-appcompat-shim-persistence-detection.md)
