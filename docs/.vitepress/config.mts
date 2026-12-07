@@ -70,6 +70,7 @@ export default defineConfig({
           { text: "Java技术", link: "/views/java/" },
           { text: "Redis", link: "/views/redis/" },
           { text: "RabbitMQ", link: "/views/rabbitmq/" },
+          { text: "消息队列", link: "/queue/" },
           { text: "Vue3", link: "/views/vue3/" },
           { text: "React", link: "/views/react/" },
           { text: "AdonisJS", link: "/views/adonisjs/" },
