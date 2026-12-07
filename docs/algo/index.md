@@ -150,3 +150,7 @@ sidebarSort: 1
 - [CDQ 分治与整体二分精讲：从「三维偏序」到「带修改的第 k 小」](cdq-divide-and-conquer.md)
 - [Link-Cut Tree 动态树精讲：从「树不会变」到「加边删边还能 O(log n) 查路径」](link-cut-tree.md)
 - [Burrows-Wheeler 变换精讲（BWT / FM-index）：把「文本搜索」变成「只存最后一列就能反向查找」](burrows-wheeler-transform.md)
+- [Kruskal 重构树精讲：从「最小生成树」到「用 LCA 回答十万次连通性查询」](kruskal-reconstruction-tree.md)
+- [反悔贪心精讲（Regret Greedy）：从「贪心选错了怎么办」到「让贪心自己反悔」](regret-greedy.md)
+- [多级时间轮精讲（Hierarchical Timing Wheel）：从「一个定时器一个线程」到「百万级延时任务不掉链子」](timing-wheel.md)
+- [关键路径精讲（CPM / AOE 网）：从「项目最快多久能做完」到「哪一环拖后腿」](critical-path.md)
