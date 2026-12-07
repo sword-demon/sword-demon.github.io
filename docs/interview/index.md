@@ -121,3 +121,4 @@ comment: false
 -   [Go 主机安全面试：Linux 隐藏进程跨视图对账检测](go-hids-linux-hidden-process-cross-view-detection.md)
 -   [Go 主机安全面试：Windows Exploit Protection 漏洞缓解策略降级检测](go-edr-windows-exploit-protection-mitigation-degradation-detection.md)
 -   [Go 主机安全面试：Windows AppCompat Shim 应用兼容性垫片持久化检测](go-edr-windows-appcompat-shim-persistence-detection.md)
+-   [Go 主机安全面试：Windows Print Spooler 驱动安装滥用与 PrintNightmare 类提权检测](go-edr-windows-print-spooler-driver-abuse-detection.md)
