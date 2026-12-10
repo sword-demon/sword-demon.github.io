@@ -124,3 +124,4 @@ comment: false
 -   [Go 主机安全面试：Windows Print Spooler 驱动安装滥用与 PrintNightmare 类提权检测](go-edr-windows-print-spooler-driver-abuse-detection.md)
 -   [Go 主机安全面试：Windows UAC 绕过与自动提升程序劫持检测](go-edr-windows-uac-bypass-auto-elevate-detection.md)
 -   [Go 主机安全面试：Windows 文件系统 ACL 弱化与 SDDL 权限篡改检测](go-edr-windows-acl-weakening-sddl-detection.md)
+-   [Go 主机安全面试：Windows Update 更新通道劫持与补丁防护降级检测](go-edr-windows-update-channel-hijack-detection.md)
