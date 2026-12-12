@@ -15,7 +15,7 @@
 
 <script setup lang="ts">
 import { ref, computed } from "vue";
-import { useData } from "vitepress";
+import { useData, withBase } from "vitepress";
 
 type State = "idle" | "loading" | "copied" | "error";
 
@@ -41,12 +41,21 @@ function setState(s: State, duration = 2000) {
   if (s !== "loading") setTimeout(() => (state.value = "idle"), duration);
 }
 
+function encodePath(path: string) {
+  return path.split("/").map(encodeURIComponent).join("/");
+}
+
 async function copyMarkdown() {
   if (state.value === "loading") return;
+  const relativePath = page.value.relativePath;
+  if (!relativePath) {
+    setState("error");
+    return;
+  }
   setState("loading");
   try {
-    // page.relativePath 形如 "posts/foo.md"，拼出 /src/posts/foo.md 的 fetch 路径
-    const srcPath = "/" + page.value.relativePath;
+    // page.relativePath 形如 "posts/foo.md"，与 buildEnd 复制到产物中的源文件路径一致
+    const srcPath = withBase("/" + encodePath(relativePath));
     const res = await fetch(srcPath);
     if (!res.ok) throw new Error(`${res.status}`);
     const md = await res.text();
