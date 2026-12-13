@@ -127,3 +127,4 @@ comment: false
 -   [Go 主机安全面试：Windows Update 更新通道劫持与补丁防护降级检测](go-edr-windows-update-channel-hijack-detection.md)
 -   [Go 主机安全面试：Linux openat2 路径解析约束与符号链接逃逸检测](go-hids-linux-openat2-path-resolution-escape-detection.md)
 -   [Go 主机安全面试：Linux uprobe/uretprobe 用户态挂钩检测与用户态采集](go-hids-linux-uprobe-userland-hook-detection.md)
+-   [Go 主机安全面试：Linux 动态链接器直接加载执行（ld.so 绕过）检测](go-hids-linux-ld-so-direct-loader-exec-detection.md)
