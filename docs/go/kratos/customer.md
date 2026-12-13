@@ -113,3 +113,6 @@ sequenceDiagram
 kratos proto add api/customer/customer.proto
 ```
 
+> [!NOTE]
+> 学习 go kratos 微服务框架
+

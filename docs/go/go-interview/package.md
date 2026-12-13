@@ -74,15 +74,21 @@ mindmap
 
 ### GOPATH 模式
 
-- 最早的管理模式随 go 语言诞生
+- 最早的管理模式随 `go` 语言诞生
+
 - 通过统一包存放的路径实现包管理
+
 - 不支持依赖包的版本控制
 
-- GOPATH 模式是指我们通过 GOPATH 来管理我们的包
-- GOPATH 路径指的是 GOPATH 这个环境变量的路径
-- GOROOT 是 go 语言的安装目录，内置的包，标准库
-- GOPATH 是 go 语言制定的工作空间
-- GOPATH 目录和 GOROOT 不能是同一个目录
+- <u>GOPATH</u> 模式是指我们通过 `GOPATH` 来管理我们的包
+
+- `GOPATH` 路径指的是 `GOPATH` 这个环境变量的路径
+
+- *GOROOT* 是 go 语言的安装目录，内置的包，标准库
+
+- **GOPATH** 是 go 语言制定的工作空间
+
+- `GOPATH` 目录和 `GOROOT` 不能是同一个目录
 
 
 
