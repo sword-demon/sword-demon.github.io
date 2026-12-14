@@ -157,3 +157,4 @@ sidebarSort: 1
 - [带权二分图匹配精讲（KM / Kuhn-Munkres）：从「顶标」到「对偶证明」，把「最多凑几对」升级成「怎么凑最划算」](km-algorithm-weighted-matching.md)
 - [小波树精讲（Wavelet Tree / 划分树）：把「区间内有多少个数小于 x」从 O(n) 压到 O(log n)](wavelet-tree.md)
 - [差分算法精讲（Myers Diff / O(ND)）：从「git diff 为什么这么快」到「最短编辑脚本」的贪心解法](myers-diff.md)
+- [矩阵快速幂精讲（Matrix Fast Exponentiation）：从「DP 转移要跑 10¹² 遍」到「O(log n) 一次算完」](matrix-fast-exponentiation.md)
