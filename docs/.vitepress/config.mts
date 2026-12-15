@@ -1,4 +1,5 @@
 import { defineConfig } from "vitepress";
+import { emitMarkdownSources } from "./copyMarkdownSources.mts";
 import { teekConfig } from "./teekConfig.mts";
 
 const descriptionTxt = "wxvirus blog and note";
@@ -103,5 +104,10 @@ export default defineConfig({
     search: {
       provider: "local",
     },
+  },
+  buildEnd(siteConfig) {
+    // 「复制 Markdown」按钮在运行时按页面相对路径 fetch 源文件，需随产物一起发布
+    const copied = emitMarkdownSources(siteConfig.srcDir, siteConfig.outDir);
+    siteConfig.logger.info(`copied ${copied} markdown source files to outDir`);
   },
 });
