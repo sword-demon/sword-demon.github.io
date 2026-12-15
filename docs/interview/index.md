@@ -129,3 +129,4 @@ comment: false
 -   [Go 主机安全面试：Linux uprobe/uretprobe 用户态挂钩检测与用户态采集](go-hids-linux-uprobe-userland-hook-detection.md)
 -   [Go 主机安全面试：Linux 动态链接器直接加载执行（ld.so 绕过）检测](go-hids-linux-ld-so-direct-loader-exec-detection.md)
 -   [Go 主机安全面试：Linux Proc Connector 进程事件采集的丢失、富化竞态与对账](go-hids-linux-proc-connector-process-event-loss-reconcile-detection.md)
+-   [Go 主机安全面试：Windows .NET CLR 注入（COR_PROFILER / Startup Hook / AppDomainManager）检测](go-edr-windows-dotnet-clr-profiler-injection-detection.md)
