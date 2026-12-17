@@ -131,3 +131,4 @@ comment: false
 -   [Go 主机安全面试：Linux Proc Connector 进程事件采集的丢失、富化竞态与对账](go-hids-linux-proc-connector-process-event-loss-reconcile-detection.md)
 -   [Go 主机安全面试：Windows .NET CLR 注入（COR_PROFILER / Startup Hook / AppDomainManager）检测](go-edr-windows-dotnet-clr-profiler-injection-detection.md)
 -   [Go 主机安全面试：Linux /dev/mem、/dev/kmem 与 /dev/port 直接物理内存访问检测](go-hids-linux-devmem-physical-memory-access-detection.md)
+-   [Go 主机安全面试：Linux 新挂载 API（open_tree / move_mount / mount_setattr）与挂载传播逃逸检测](go-hids-linux-new-mount-api-mount-propagation-escape-detection.md)
