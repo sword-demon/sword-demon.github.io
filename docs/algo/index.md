@@ -159,3 +159,4 @@ sidebarSort: 1
 - [差分算法精讲（Myers Diff / O(ND)）：从「git diff 为什么这么快」到「最短编辑脚本」的贪心解法](myers-diff.md)
 - [矩阵快速幂精讲（Matrix Fast Exponentiation）：从「DP 转移要跑 10¹² 遍」到「O(log n) 一次算完」](matrix-fast-exponentiation.md)
 - [Raft 共识算法精讲（Raft Consensus）：从「三副本怎么保证写入不丢」到 Leader 选举与日志复制的完整拆解](raft-consensus.md)
+- [概率与期望 DP 精讲（Expected Value DP）：从「平均要重试几次」到「一次线性方程组算出所有状态的期望」](expected-value-dp.md)
