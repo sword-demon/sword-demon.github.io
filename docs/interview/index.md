@@ -134,3 +134,4 @@ comment: false
 -   [Go 主机安全面试：Linux 新挂载 API（open_tree / move_mount / mount_setattr）与挂载传播逃逸检测](go-hids-linux-new-mount-api-mount-propagation-escape-detection.md)
 -   [Go 主机安全面试：Linux 语言运行时启动钩子持久化检测（Python .pth / JAVA_TOOL_OPTIONS / NODE_OPTIONS / .user.ini）](go-hids-linux-runtime-startup-hook-persistence-detection.md)
 -   [Go 主机安全面试：Linux OverlayFS 写穿、白化与元数据复制语义下的文件可见性与检测盲区](go-hids-linux-overlayfs-copyup-whiteout-detection.md)
+-   [Go 主机安全面试：Linux SysV IPC 与 POSIX IPC 共享内存/消息队列后门通道检测](go-hids-linux-ipc-shared-memory-queue-backdoor-detection.md)
