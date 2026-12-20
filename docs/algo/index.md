@@ -160,3 +160,5 @@ sidebarSort: 1
 - [矩阵快速幂精讲（Matrix Fast Exponentiation）：从「DP 转移要跑 10¹² 遍」到「O(log n) 一次算完」](matrix-fast-exponentiation.md)
 - [Raft 共识算法精讲（Raft Consensus）：从「三副本怎么保证写入不丢」到 Leader 选举与日志复制的完整拆解](raft-consensus.md)
 - [概率与期望 DP 精讲（Expected Value DP）：从「平均要重试几次」到「一次线性方程组算出所有状态的期望」](expected-value-dp.md)
+- [插头 DP 精讲（Plug DP / 轮廓线 DP）：从「铺地砖」到「数清哈密顿回路」](plug-dp.md)
+- [离线动态连通性精讲（时间线段树分治 + 可撤销并查集）：从「并查集删不了边」到「回滚一下就有了」](offline-dynamic-connectivity.md)
