@@ -164,3 +164,4 @@ sidebarSort: 1
 - [离线动态连通性精讲（时间线段树分治 + 可撤销并查集）：从「并查集删不了边」到「回滚一下就有了」](offline-dynamic-connectivity.md)
 - [容斥原理精讲（Inclusion-Exclusion）：从「至少命中一个条件」到「2^k 子集枚举与二项式反演」](inclusion-exclusion.md)
 - [李超线段树精讲（Li Chao Tree）：从「维护一组直线，问某个 x 谁最高」到「x 不单调也能做 DP 优化」](li-chao-tree.md)
+- [高精度运算精讲（Big Integer Arithmetic）：从「0.1 + 0.2 !== 0.3」到「手写一个能算 10^10000 的 BigInt」](big-integer-arithmetic.md)
