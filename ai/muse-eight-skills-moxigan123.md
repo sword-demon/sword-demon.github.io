@@ -42,6 +42,7 @@ tweetCount: 1
 一次性解锁 300 个中文生活技能！京东保价、火车票候补、账单整理、快递追踪，让 AI 真正融入日常生活。
 
 🔗 [github.com/jasonbitsmith/](https://t.co/cN0J3PqM9Q)…
+[https://github.com/jasonbitsmith/muse-skills](https://github.com/jasonbitsmith/muse-skills)
 
 ## 4️⃣ Muse Video Prompt｜长视频生成外挂
 
@@ -61,13 +62,13 @@ tweetCount: 1
 
 🔗 [github.com/nextlevelbuild](https://t.co/Ds2AYBrX59)…
 
-## 7️⃣ Grok X Search｜X 流量情报站
+## 7️⃣ Grok X Search｜X 流量情报站 --- **已不能使用**
 
 直接接入 Grok 的搜索能力，实时挖掘爆款推文、热门话题和评论区讨论。做 X 自媒体的朋友必装！
 
 🔗 [github.com/kgmkm/muse-gro](https://t.co/uBBHPIA6iI)…
 
-## 8️⃣ 女娲 Nuwa｜私人顶级智囊团
+## 8️⃣ 女娲 Nuwa｜私人顶级智囊团 -- **已不能使用**
 
 最离谱的一个！能够蒸馏行业大佬的思维框架、决策逻辑和表达方式，让顶级高手的思考方法成为你的 AI 技能。
 
