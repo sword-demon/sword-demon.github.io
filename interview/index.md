@@ -138,3 +138,4 @@ comment: false
 -   [Go 主机安全面试：Windows 落地执行痕迹还原（Prefetch / USN Journal / LNK）与时间线交叉校验](go-hids-windows-prefetch-usn-lnk-artifact-timeline-detection.md)
 -   [Go 主机安全面试：Windows Office 宏（VBA / Excel 4.0 XLM / DDE）解析与 VBA Stomping 检测](go-hids-windows-office-vba-macro-stomping-detection.md)
 -   [Go 主机安全面试：Linux 磁盘加密与完整性链路（dm-crypt / LUKS2 / dm-verity）检测](go-hids-linux-disk-encryption-dm-verity-integrity-detection.md)
+-   [Go 主机安全面试：Windows 直接/间接系统调用对用户态 Hook 的绕过与检测](go-edr-windows-direct-syscall-hook-evasion-detection.md)
