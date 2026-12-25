@@ -11,7 +11,7 @@ categories:
 
 # Google 2026 年 70 条实用技巧怎么用
 
-Google 官方账号 [@NewsFromGoogle](https://x.com/NewsFromGoogle) 在 2026-12-23 发了一篇长文，把全年 70 条 Gemini、搜索、地图、Chrome、相册和账号安全用法收在一起。中文整理帖是 [@hongyangchun](https://x.com/hongyangchun/status/2136321372049858588)，英文原帖是 [2135763894199050439](https://x.com/NewsFromGoogle/status/2135763894199050439)。
+Google 官方账号 [@NewsFromGoogle](https://x.com/NewsFromGoogle) 在 2026-12-23 发了一篇长文，把全年 70 条 Gemini、搜索、地图、Chrome、相册和账号安全用法收在一起。中文全文整理是 [@hongyangchun](https://x.com/hongyangchun/status/2136321372049858588)。[@bozhou_ai](https://x.com/bozhou_ai/status/2136484065180307659) 从中只抽出 8 个功能：Docs MCP、文件切片、Antigravity、AI Studio、Gemma 4、Chrome Skills、Sheets 填表和 Vids 额度。英文原帖是 [2135763894199050439](https://x.com/NewsFromGoogle/status/2135763894199050439)。
 
 下面按使用场景重排，不逐条复述。产品名、数字和提示词来自这篇整理，**我没有在本机逐条点开验证**；地区、账号套餐和客户端版本都会改变入口。
 
@@ -45,6 +45,7 @@ Google 还给了导入旧助手记忆的路径：用它提供的偏好提取提�
 - **Gemini Docs MCP + Agent Skills** 用来避开训练数据过期。整理文引用 2026 年 4 月评测：相对普通提示词，通过率 96.3%，每个正确答案的 token 降 63%。这是文中转述的数字，不是我复现的结果。
 - **文件切片** 让 API 只读 PDF 页、表格区域或音视频时间段，并按实际查看量计费。
 - **Gemma 4** 采用 Apache 2.0。文中给出的本地门槛是：E2B/E4B 可上手机和树莓派；12B 需要约 16 GB 显存或统一内存；量化后的 26B MoE 与 31B 面向消费级显卡。模型从 Hugging Face、Kaggle 或 Ollama 获取。
+- **Google Vids** 接入 Gemini Omni 1.2 Flash 后，可生成更长片段、做精细编辑并提升到 1080p。整理文称所有 Google 账号在 2027-01-31 前每月额度从 4 条增至 25 条，到期后是否保留未知。
 
 这些数字和资格限制都以 Google 当时的文档为准。真正接入前先看对应 SDK 页，不要按这篇笔记里的模型名直接写死。
 
@@ -78,4 +79,5 @@ Google 还给了导入旧助手记忆的路径：用它提供的偏好提取提�
 ## 资料
 
 - 英文原帖：<https://x.com/NewsFromGoogle/status/2135763894199050439>
-- 中文整理：<https://x.com/hongyangchun/status/2136321372049858588>
+- 中文全文：<https://x.com/hongyangchun/status/2136321372049858588>
+- 8 个功能筛选：<https://x.com/bozhou_ai/status/2136484065180307659>
