@@ -165,3 +165,5 @@ sidebarSort: 1
 - [容斥原理精讲（Inclusion-Exclusion）：从「至少命中一个条件」到「2^k 子集枚举与二项式反演」](inclusion-exclusion.md)
 - [李超线段树精讲（Li Chao Tree）：从「维护一组直线，问某个 x 谁最高」到「x 不单调也能做 DP 优化」](li-chao-tree.md)
 - [高精度运算精讲（Big Integer Arithmetic）：从「0.1 + 0.2 !== 0.3」到「手写一个能算 10^10000 的 BigInt」](big-integer-arithmetic.md)
+- [SipHash 精讲（哈希洪水防御）：从「一个 POST 请求打挂整台服务器」到「为什么 Rust 和 Python 都换成了它」](siphash.md)
+- [最大权闭合图精讲（Max Weight Closure）：从「选项目必须选依赖」到「一次最小割就解决」](max-weight-closure.md)
