@@ -141,3 +141,4 @@ comment: false
 -   [Go 主机安全面试：Windows 直接/间接系统调用对用户态 Hook 的绕过与检测](go-edr-windows-direct-syscall-hook-evasion-detection.md)
 -   [Go 主机安全面试：Linux cgroup v1 release_agent 容器逃逸检测](go-hids-linux-cgroup-release-agent-container-escape-detection.md)
 -   [Go 主机安全面试：Linux XDG Autostart 自启动项与 systemd 用户级服务持久化检测](go-hids-linux-xdg-autostart-desktop-entry-persistence-detection.md)
+-   [Go 主机安全面试：Windows PE 文件解析与 Authenticode 签名校验落地检测](go-edr-windows-pe-authenticode-signature-verification.md)
