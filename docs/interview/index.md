@@ -143,3 +143,4 @@ comment: false
 -   [Go 主机安全面试：Linux XDG Autostart 自启动项与 systemd 用户级服务持久化检测](go-hids-linux-xdg-autostart-desktop-entry-persistence-detection.md)
 -   [Go 主机安全面试：Windows PE 文件解析与 Authenticode 签名校验落地检测](go-edr-windows-pe-authenticode-signature-verification.md)
 -   [Go 主机安全面试：Linux 登录会话审计（utmp/wtmp/btmp/lastlog）篡改与痕迹清除检测](go-hids-linux-login-session-audit-tamper-detection.md)
+-   [Go 主机安全面试：Linux xinetd/inetd 服务化后门与配置-实听端口对账检测](go-hids-linux-xinetd-inetd-service-backdoor-detection.md)
