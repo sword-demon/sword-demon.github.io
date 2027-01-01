@@ -21,7 +21,7 @@ tweetCount: 1
 
 卧槽！！！Muse 千万别裸奔着用！！！
 
-发现了 8 个堪称外挂级别的 Skills，装完之后，Muse 和原版简直就是两个物种！🥹
+发现了 6 个堪称外挂级别的 Skills，装完之后，Muse 和原版简直就是两个物种！🥹
 
 建议直接收藏，挨个安排上👇
 
@@ -30,12 +30,6 @@ tweetCount: 1
 不用注册，不用 API Key，一次就能读取 20 个网页！查资料、读 PDF、交叉验证信息，再也不用自己到处翻网页了。
 
 🔗 [mcp.parallel.ai/mcp](https://t.co/3w1nlkZezo)
-
-## 2️⃣ Scrapling｜全网数据采集神器
-
-开源爬虫界的狠角色！动态网页、批量数据采集、竞品监控统统搞定，还能直接输出 Markdown。
-
-🔗 [github.com/D4Vinci/Scrapl](https://t.co/o9rgCL0bzS)…
 
 ## 3️⃣ Muse Skills｜生活万能助手
 
@@ -61,21 +55,3 @@ tweetCount: 1
 内置 80 种设计风格、194 套配色、74 组字体搭配，终于不用再忍受 AI 做出来的廉价网页了！
 
 🔗 [github.com/nextlevelbuild](https://t.co/Ds2AYBrX59)…
-
-## 7️⃣ Grok X Search｜X 流量情报站 --- **已不能使用**
-
-直接接入 Grok 的搜索能力，实时挖掘爆款推文、热门话题和评论区讨论。做 X 自媒体的朋友必装！
-
-🔗 [github.com/kgmkm/muse-gro](https://t.co/uBBHPIA6iI)…
-
-## 8️⃣ 女娲 Nuwa｜私人顶级智囊团 -- **已不能使用**
-
-最离谱的一个！能够蒸馏行业大佬的思维框架、决策逻辑和表达方式，让顶级高手的思考方法成为你的 AI 技能。
-
-🔗 [github.com/alchaincyf/nuw](https://t.co/ycziwr7Pvs)…
-
-别人还在把 Muse 当聊天机器人，你已经可以让它帮你搜集情报、设计网站、制作视频、分析数据了。
-
-这才是 AI Agent 的正确打开方式！！！
-
-不用一个个研究怎么安装，直接把整条帖子丢给 Muse，让它找到对应项目、检查权限并自行安装！
