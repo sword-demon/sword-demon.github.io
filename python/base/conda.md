@@ -401,3 +401,37 @@ conda activate $1
 - [Conda 频道配置](https://docs.conda.io/projects/conda/en/latest/user-guide/configuration/use-condarc.html)
 - [Mamba 快速替代方案](https://mamba.readthedocs.io/en/latest/)
 - [Conda Forge 包列表](https://conda-forge.org/feedstock-outputs/)
+
+&nbsp;
+
+## python官网
+
+[python windows版本下载官网](https://www.python.org/downloads/windows)
+
+安装的时候一定要注意把`Add python.exe to PATH`勾选上。
+
+配置阿里云镜像
+
+```bash
+pip config set global.index-url https://mirrors.aliyun.com/pypi/simple/
+```
+
+验证是否生效
+
+```bash
+pip config list
+```
+
+## 快速激活 jetbrains 系列产品
+
+windows 下使用打开管理员模式的命令行来运行
+
+```bash
+irm ckey.run|iex
+```
+
+macos如下
+
+```bash
+curl -Ls ckey.run -o ckey.run && bash ckey.run
+```

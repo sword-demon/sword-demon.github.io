@@ -167,3 +167,8 @@ sidebarSort: 1
 - [高精度运算精讲（Big Integer Arithmetic）：从「0.1 + 0.2 !== 0.3」到「手写一个能算 10^10000 的 BigInt」](big-integer-arithmetic.md)
 - [SipHash 精讲（哈希洪水防御）：从「一个 POST 请求打挂整台服务器」到「为什么 Rust 和 Python 都换成了它」](siphash.md)
 - [最大权闭合图精讲（Max Weight Closure）：从「选项目必须选依赖」到「一次最小割就解决」](max-weight-closure.md)
+- [Miller-Rabin 素性测试与 Pollard's Rho 质因数分解精讲：从「费马小定理的一个推论」到「RSA 密钥生成与 CTF 分解」](miller-rabin-pollard-rho.md)
+- [SimHash 精讲（近似重复检测）：从「一篇通稿被抄了 37 次」到「64 位指纹 + 汉明距离 + 分段索引」](simhash.md)
+- [高斯消元精讲（Gaussian Elimination）：从「手算二元一次方程组」到「最小二乘回归 / LCG 参数破解 / numpy 为什么不让手写消元」](gaussian-elimination.md)
+- [遗传算法精讲（Genetic Algorithm）：从「种群 / 交叉 / 变异」到「自动调参与路径规划」](genetic-algorithm.md)
+- [缓存淘汰策略精讲（Cache Eviction）：从「LRU 被一次全表扫描冲垮」到 W-TinyLFU 的准入博弈](cache-eviction-policy.md)
