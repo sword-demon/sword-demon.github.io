@@ -10,3 +10,4 @@ docs/.vitepress/cache/
 .claude/
 .codex/
 .workbuddy/
+docs/.quiet/
