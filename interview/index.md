@@ -146,3 +146,4 @@ comment: false
 -   [Go 主机安全面试：Linux xinetd/inetd 服务化后门与配置-实听端口对账检测](go-hids-linux-xinetd-inetd-service-backdoor-detection.md)
 -   [Go 主机安全面试：Windows EVTX 二进制日志解析与日志篡改检测](go-edr-windows-evtx-binary-log-parsing-tamper-detection.md)
 -   [Go 主机安全面试：Windows 组策略 registry.pol 解析与策略篡改检测](go-edr-windows-gpo-registry-pol-tamper-detection.md)
+-   [Go 主机安全面试：Linux logrotate 配置注入与轮转脚本执行链检测](go-hids-linux-logrotate-config-injection-detection.md)
